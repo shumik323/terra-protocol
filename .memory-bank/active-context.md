@@ -2,33 +2,32 @@
 
 ## Текущая задача
 
-- [краткое описание задачи]
+- Интеграция claude-code-spinner в terra-protocol
 
 ## Контекст и ограничения
 
-- [ключевые вводные]
-- [архитектурные/технические ограничения]
+- claude-code-spinner — конфиг-набор для Claude Code (spinner phrases + stop hook)
+- Интегрирован как поддиректория `spinner/` в terra-protocol
+- `.claude/commands/` на уровне корня для работы slash-команд
 
 ## Что сделано
 
-- [шаг 1]
-- [шаг 2]
+- Создана директория `spinner/` с `spinners.json`, `hooks.json`, `assets/`, `sounds/`
+- Созданы `.claude/commands/install-spinner.md` и `install-hook.md` с обновлёнными путями
+- Добавлена секция Spinner в README.md
 
 ## Что осталось
 
-- [следующий шаг 1]
-- [следующий шаг 2]
+- Нет
 
 ## Риски и блокеры
 
-- [нет / описание]
+- Нет
 
 ## Проверки
 
-- `npm run type-check` — [status]
-- `npm run lint` — [status]
-- `npm run test` — [status]
+- Визуальная проверка структуры — OK
 
 ## Примечания
 
-- [дополнительная информация]
+- Звуковой хук работает только на macOS (afplay)
